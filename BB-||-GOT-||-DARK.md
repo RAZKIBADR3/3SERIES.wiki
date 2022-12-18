@@ -1,5 +1,0 @@
-![3SEREIS3](https://user-images.githubusercontent.com/96654573/208242490-08652786-71ae-4385-b1df-1cc31e131e35.png)
-![3SEREIS4](https://user-images.githubusercontent.com/96654573/208242507-568cae39-2370-452e-9813-bfd8c7df4969.png)
-![3SEREIS5](https://user-images.githubusercontent.com/96654573/208242526-9ee743de-2cc8-49a4-b95a-2630eeb5d626.png)
-![3SEREIS_R3](https://user-images.githubusercontent.com/96654573/208242548-c12b6213-497d-4f8b-a1e4-78f1b9c273d2.png)
-![3SEREIS_R2](https://user-images.githubusercontent.com/96654573/208242572-089b88b3-0401-4c4d-a7da-6bb651d0247e.png)
